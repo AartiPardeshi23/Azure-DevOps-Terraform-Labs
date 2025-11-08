@@ -1,0 +1,11 @@
+{
+  "manifestVersion": 1,
+  "id": "sample-extension",
+  "version": "1.0.0",
+  "name": "My Custom ADO Extension",
+  "publisher": "YOUR_PUBLISHER_ID",
+  "targets": [
+    { "id": "Microsoft.VisualStudio.Services" }
+  ],
+  "description": "My first custom Azure DevOps extension"
+}
